@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+  <head>
+      <title>
+          ABOUT NEWSPAPER 
+      </title>
+       <link rel="stylesheet" href="newspaper.css">
+    <style> 
+     .newspaper-header {
+        color: navy;
+        text-align: center;
+        background-color: lightgray;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 36px;
+        font-weight: bold;
+        padding: 10px;
+      }
+      .newspaper-subheader {
+        color: darkred;
+        text-align: center;
+        font-family: 'Georgia', serif;
+        font-size: 24px;
+        font-style: italic;
+        margin-top: -10px;
+        margin-bottom: 20px;
+      }
+      
+      .newspaper{
+        display: flex;
+        justify-content: space-between;
+        padding: 20px;
+        gap:20px;
+        border: 1px solid rgb(100, 60, 20);
+        margin: 20px;
+        border-radius: 10px;
+      }
+      .newspaper> div:first-child {
+        flex: 2;
+      }
+
+      .newspaper> div:not(:first-child) {
+        flex: 1;
+        border-left: 2px solid rgb(100, 60, 20);
+        padding-left: 15px;
+      }
+      .newspaper> div:first-child p {
+        column-count: 2;
+        column-gap: 30px;
+      }
+
+      .column {
+        flex: 1;
+        padding: 15px;
+        border: 1px solid (100, 60, 20);
+        border-radius: 5px;
+        border-top: 5px solid darkblue;
+        border-bottom: 5px solid darkblue;
+       
+       
+      }
+
+      h3 {
+        color: darkblue;
+        font-family: 'Arial', sans-serif;
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+      img {
+        display: block;
+        margin: 15px auto;
+        border-radius: 8px;
+      }
+   
+      
+      
+    </style>  
+  </head>
+  <body>
+      <h1 class="newspaper-header"> 
+        THE DAILY TIMES
+      </h1>
+      <h2 class="newspaper-subheader">
+        Your Trusted Source for News
+      </h2>
+ 
+<div class="newspaper">
+       <div class="column">
+             <h3>Main Story </h3>
+             <p> From the quiet ocean grounds to the sunny shores, there is a sadist
+              on the move. The sadist is known to attack unsuspecting victims, leaving them
+              in a state of shock and confusion. Authorities are urging the public to stay vigilant
+              and report any suspicious activity. The sadist is described as a tall figure,
+              often seen wearing dark clothing and a hat. If you have any information about the sadist
+              please contact your local authorities immediately.
+             </p>
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                 alt="Main Story Image" width="300" height="200">
+             
+
+        <div class="column">
+              <h3>Sports News</h3>
+              <p> The local football team has made it to the finals after a thrilling match
+                against their rivals. The game was filled with excitement and tension as both teams
+                fought hard for victory. In the end, the local team emerged victorious with a score of 3-2.
+                Fans are eagerly anticipating the final match, which is set to take place next week.
+                The team is determined to bring home the championship trophy and make their fans proud.
+              </p>
+        </div>    
+        <div class="column">
+              <h3>Weather Update</h3>
+              <p> The weather forecast for the week ahead predicts a mix of sunshine and rain.
+                Monday and Tuesday are expected to be sunny with temperatures reaching up to 75 degrees.
+                However, a cold front is expected to move in on Wednesday, bringing rain and cooler temperatures.
+                By the weekend, the weather is expected to clear up again with sunny skies and mild temperatures.
+                Residents are advised to stay updated on the weather conditions and plan accordingly.
+              </p>
+        </div>
+       </div>
+</div>   
+<!-- New Section -->
+<div class="newspaper">    
+    <div class="column">
+      <h3>Entertainment News</h3>
+      <p> The latest blockbuster movie has taken the box office by storm, breaking records
+        and receiving rave reviews from critics and audiences alike. The film, which features
+        a star-studded cast and stunning visual effects, has been praised for its compelling storyline
+        and captivating performances. Fans are flocking to theaters to experience the cinematic spectacle,
+        making it one of the highest-grossing films of the year. The movie is set to be released on streaming
+        platforms next month, allowing even more viewers to enjoy the thrilling adventure.
+      </p>
+    </div>
+
+    <div class="column">
+      <h3>Technology News</h3>
+      <p> A major tech company has announced the release of its latest smartphone model,
+        which boasts cutting-edge features and innovative design. The new device is equipped
+        with a powerful processor, advanced camera system, and enhanced battery life, making it
+        a top contender in the competitive smartphone market. The company has also introduced
+        new software updates that improve user experience and provide additional functionality.
+        Tech enthusiasts are eagerly anticipating the launch event, which is scheduled for next month.
+      </p>
+    </div>
+    <div class="column">
+      <h3>Health News</h3>
+      <p> A recent study has revealed new insights into the benefits of a balanced diet
+        and regular exercise for overall health and well-being. The research, conducted by
+        leading health experts, emphasizes the importance of consuming a variety of nutrient-rich foods
+        and engaging in physical activity to maintain a healthy lifestyle. The study also highlights
+        the positive impact of these habits on mental health, stress reduction, and disease prevention.
+        Health professionals are encouraging individuals to adopt these practices for long-term health benefits.
+      </p>
+  </div>    
+</div>  
+
+  
+  </body>
+
+    
+</html>

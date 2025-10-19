@@ -1,0 +1,113 @@
+ .topic {
+    color: sienna;
+    background-color: bisque;
+    text-align: center;
+    height: 40px;
+    border: solid sienna 2px;
+    border-radius: 12px;
+    
+  }
+  .h2 {
+    color: peru;
+    text-align: center;
+    line-height: 1;
+    font-family:  garamond, serif;
+    font-size: 20px;
+    font-weight: bold;
+
+   }
+    .receipt{
+       width: 480px;
+       padding: 20px;
+       background-color: bisque; /* white paper look */
+       color: rgb(75, 46, 5); /* deep coffee brown text */
+       border: 1.5px dashed rgb(160, 130, 100); /* neat dashed border like a receipt */
+       border-radius: 6px;
+       line-height: 1.4;
+       height: auto;
+       margin-right: auto;
+    }
+
+    .container {
+      display: flex;           /* puts items side by side */
+     justify-content: center; /* centers them horizontally */
+     gap: 10px;               /* space between the boxes */
+     margin: 30px;
+    }
+    
+    .customer-info {
+      width: 480px;
+      padding: 20px;
+      background-color: bisque; /* white paper look */
+      color: rgb(75, 46, 5); /* deep coffee brown text */
+      border: 1.5px dashed rgb(160, 130, 100); /* neat dashed border like a receipt */
+      border-radius: 6px;
+      line-height: 1.4;
+      height: auto;
+      margin-left: auto;
+    }
+    .nameholder {
+      width: 90%;
+      padding: 10px;
+      margin-top: 3px;
+      border: 1.5px solid rgb(160, 130, 100);
+      border-radius: 4px;
+      font-size: 16px;
+     
+    }
+    .cardnumber-holder {
+      width: 90%;
+      padding: 10px;
+      margin-top: 3px;
+      border: 1.5px solid rgb(160, 130, 100);
+      border-radius: 4px;
+      font-size: 16px;
+    }
+
+    .total {
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .thankyou {
+      font-style: italic;
+      font-size: 20px;
+      text-align: center;
+      margin-top: 10px;
+    }
+    .customername {
+      font-weight: bold;
+      font-size: 18px;
+      margin-bottom: 5px;
+    }
+    .cardnumber {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+    .paid {
+      font-weight: bold;
+      font-size: 18px;
+      margin-top: 15px;
+      margin-bottom: 5px;
+    }
+    .placeorder-button {
+      background-color: sienna;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      display: block;
+      margin: 20px auto;
+      width: 300px;
+    }
+    .placeorder-button:hover {
+      background-color: peru;
+    }
+    .placeorder-button:active {
+     opacity: 0.8;
+    }
+      
+    
